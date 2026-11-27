@@ -1,6 +1,5 @@
-# ML--Linear-Regression-Sales-Prediction-Project
-Market Campaign Sales Prediction | Linear Regression
-Project Overview
+# Market Campaign Sales Prediction | Linear Regression
+# Project Overview
 This project uses Linear Regression to predict sales from market campaign and business-related features. The notebook follows a complete machine-learning workflow, from exploratory data analysis and data preprocessing to model training, evaluation, diagnostic testing, and business interpretation.
 
 The goal is to understand which campaign-related factors are associated with sales and build a regression model that can estimate sales on unseen data.
